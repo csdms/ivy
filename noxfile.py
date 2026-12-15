@@ -30,7 +30,7 @@ def test(session: nox.Session) -> None:
     session.run("pytest", *args)
 
 
-@nox.session(name="test-notebooks", python="3.13")
+@nox.session(name="test-notebooks", python=["3.13", "3.14", "3.15"])
 def test_notebooks(session: nox.Session) -> None:
     """Run the notebooks."""
     args = [
