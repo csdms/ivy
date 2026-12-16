@@ -56,6 +56,5 @@ keywords:
   - shell
   - jupyter
 license: CC-BY-4.0
-commit: be832698a2fe3811cf27707e8314c2109d982942
-version: '2024.0'
-date-released: '2024-07-26'
+version: '2026.0'
+date-released: '2026-12-16'

@@ -2,9 +2,11 @@
 
 A record of changes to CSDMS Ivy.
 
-## Unreleased
+## [v2026.0](https://github.com/csdms/ivy/releases/tag/v2026.0) (2026-12-16)
 <small>[Compare with v2025.0](https://github.com/csdms/ivy/compare/v2025.0...main)</small>
 
+* Update testing and CI workflows (#173)
+* Maintenance updates after ESPIn 2026 (#172)
 * Add Landlab noteboos for ESPIn 2026 (#170, #171)
 * Fix broken link to image in OOP lesson (#169)
 * Increment versions in CI and venv (#167)
