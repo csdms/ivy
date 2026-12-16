@@ -6,6 +6,9 @@ concurrency:
   group: ${{ github.ref }}-${{ github.workflow }}
   cancel-in-progress: true
 
+env:
+  PYTHON_VERSION: "3.14"
+
 jobs:
   test-notebooks:
 
@@ -16,12 +19,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: 3.13
+          python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Install nox
         run: pip install nox
@@ -30,4 +33,4 @@ jobs:
         env:
           MPLBACKEND: "Agg"
           OPENTOPOGRAPHY_API_KEY: ${{ secrets.OPENTOPOGRAPHY_API_KEY }}
-        run: nox -s test-notebooks --python "3.13"
+        run: nox -s test-notebooks --python ${{ env.PYTHON_VERSION }}

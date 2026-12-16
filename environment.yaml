@@ -19,7 +19,7 @@ dependencies:
   - imageio
   - ipykernel
   - jupyter
-  - landlab >=2.10
+  # - landlab >=2.10
   - matplotlib
   - numpy
   - pandas
@@ -34,4 +34,5 @@ dependencies:
   - tqdm
   - nox
   - pip:
+    - landlab >=2.11
     - git+https://github.com/csdms/bmi-example-python.git
